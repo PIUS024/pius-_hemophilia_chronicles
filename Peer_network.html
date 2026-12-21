@@ -6,111 +6,39 @@
   <title>Peer Support Networks for Blood Disorders – Pius' Hemophilia Chronicles</title>
   <meta name="description" content="Join Kenya’s strongest peer support networks for haemophilia, SCD, VWD. WhatsApp groups, monthly meetups, youth camps, women’s circles – 2025 updated." />
   <link rel="canonical" href="https://piushemophilachronicles.org/psycho-education/peer-support-networks.html" />
-  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/site.css" />
   <style>
-    :root{--primary:#b22222;--primary-light:#ef5350;--accent:#1b5e20;--muted:#f5f5f5;--text:#222;--muted-text:#555;--radius:12px;--shadow:0 8px 32px rgba(0,0,0,.12);--transition:all .3s ease;--max-width:1200px;--font:"Inter",system-ui,sans-serif}
-    *{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font);line-height:1.6;color:var(--text);background:linear-gradient(#fff,var(--muted))}
-    .container{max-width:var(--max-width);margin:0 auto;padding:0 20px}img{max-width:100%;height:auto;display:block}
-    header{background:#fff;position:sticky;top:0;z-index:100;box-shadow:0 2px 20px rgba(0,0,0,.08)}
-    .header-inner{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;padding:14px 20px}
-    .logo{display:flex;align-items:center;gap:12px;text-decoration:none}
-    .logo img{height:48px;width:48px;object-fit:contain}
-    .logo h1{font-size:1.1rem;margin:0;color:var(--primary);font-weight:800}
-    .nav-main{display:flex;gap:14px;align-items:center;justify-self:center}
-    .nav-main a{padding:10px 14px;border-radius:8px;text-decoration:none;color:var(--muted-text);font-weight:600;transition:var(--transition)}
-    .nav-main a:hover,.nav-main a.active{background:#f0f0f0;color:var(--text)}
-    .cta-join{background:var(--primary);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700}
-    .mega-container{position:relative}
-    .mega-toggle{padding:10px 14px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--muted-text)}
-    .mega-toggle:hover{background:#f0f0f0;color:var(--text)}
-    .mega-menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;width:clamp(700px,85vw,1000px);margin-top:8px;z-index:101}
-    .mega-container:hover .mega-menu,.mega-container:focus-within .mega-menu{display:block;animation:fadeIn .3s ease}
-    @keyframes fadeIn{from{opacity:0;transform:translateX(-50%) translateY(-8px)}to{opacity:1;transform:translateX(-50%) translateY(0)}}
-    .mega-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px}
-    .mega-col h4{color:var(--primary);font-size:1.1rem;margin-bottom:12px;font-weight:700;display:flex;align-items:center;gap:6px}
-    .mega-col ul{list-style:none}
-    .mega-col a{display:block;padding:8px 0;color:var(--muted-text);text-decoration:none;border-radius:6px;transition:var(--transition)}
-    .mega-col a:hover{color:var(--text);background:#f7f7f7;padding-left:4px}
-    .mega-col p{font-size:.85rem;color:var(--muted-text);margin-top:2px}
-    .hamburger{display:none;font-size:1.5rem;background:none;border:none;cursor:pointer;color:var(--text)}
-    @media(max-width:768px){.hamburger{display:block}.nav-main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:16px;box-shadow:var(--shadow)}
-      .nav-main.active{display:flex}.mega-menu{position:static;transform:none;width:100%;background:#fafafa;padding:16px;margin-top:0}
-      .mega-grid{grid-template-columns:1fr}.mega-col h4{cursor:pointer;justify-content:space-between}
-      .mega-col h4::after{content:'+'}.mega-col.active h4::after{content:'−'}
-      .mega-col ul{display:none;padding-left:16px}.mega-col.active ul{display:block}
-      .header-inner{grid-template-columns:auto auto;justify-content:space-between}.cta-join{grid-column:2;grid-row:1}}
-    .hero{min-height:85vh;display:flex;align-items:center;background:linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.2)),url('VOICES LOGO.jpg') center/cover;color:#fff;padding:60px 0}
-    .hero h1{font-size:clamp(2.2rem,5vw,3.8rem);margin-bottom:16px;font-weight:800}
-    .hero p{font-size:1.15rem;max-width:680px;margin-bottom:28px;opacity:.95}
-    .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:10px;text-decoration:none;font-weight:700;transition:var(--transition)}
-    .btn-primary{background:var(--primary);color:#fff;box-shadow:0 4px 16px rgba(178,34,34,.3)}
-    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(178,34,34,.4)}
-    .btn-success{background:var(--accent);color:#fff}
-    section{padding:70px 0}.section-title{font-size:2.2rem;color:var(--primary);text-align:center;margin-bottom:16px;font-weight:800}
-    .section-subtitle{max-width:700px;margin:0 auto 40px;color:var(--muted-text);font-size:1.1rem;text-align:center}
-    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
-    .card{background:#fff;border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);transition:var(--transition)}
-    .card:hover{transform:translateY(-6px);box-shadow:0 16px 40px rgba(0,0,0,.15)}
-    .card h3{color:var(--primary);margin-bottom:12px;font-weight:700}
-    .card p{color:var(--muted-text);margin-bottom:16px}
-    .fade-in{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}
-    .fade-in.visible{opacity:1;transform:translateY(0)}
-    .scroll-indicator{position:fixed;top:0;left:0;height:3px;background:var(--primary);width:0%;z-index:1000;transition:width .1s}
-    footer{background:#111;color:#ccc;padding:50px 0 20px}
-    .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;margin-bottom:40px}
-    .footer-col h4{color:#fff;margin-bottom:16px}
-    .footer-col a{color:#aaa;text-decoration:none;display:block;margin-bottom:8px}
-    .footer-col a:hover{color:#fff}
-    .social{display:flex;gap:12px;margin-top:16px}
-    .social a{width:36px;height:36px;background:#333;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.1rem}
-    .footer-bottom{text-align:center;padding-top:20px;border-top:1px solid #333;font-size:.9rem;color:#777}
-    .content-section{margin-bottom:40px}
-    .network-card{background:linear-gradient(135deg,#fff 0%,#f0f8ff 100%);border:2px solid var(--primary-light);padding:24px;border-radius:var(--radius)}
-    .network-card h3{font-size:1.4rem;margin-bottom:12px;color:var(--primary)}
-    .join-btn{background:var(--accent);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;gap:8px}
-    .join-btn:hover{background:#156c15}
-    .highlight{background:var(--muted);padding:28px;border-radius:var(--radius);margin:32px 0;text-align:center}
-    .testimony{background:#fff9c4;padding:20px;border-radius:var(--radius);margin:24px 0;font-style:italic}
-  </style>
+.btn-success{background:var(--accent);color:#fff}
+.content-section{margin-bottom:40px}
+.network-card{background:linear-gradient(135deg,#fff 0%,#f0f8ff 100%);border:2px solid var(--primary-light);padding:24px;border-radius:var(--radius)}
+.network-card h3{font-size:1.4rem;margin-bottom:12px;color:var(--primary)}
+.join-btn{background:var(--accent);color:#fff;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+.join-btn:hover{background:#156c15}
+.highlight{background:var(--muted);padding:28px;border-radius:var(--radius);margin:32px 0;text-align:center}
+.testimony{background:#fff9c4;padding:20px;border-radius:var(--radius);margin:24px 0;font-style:italic}
+</style>
 </head>
 <body>
-<div class="scroll-indicator" id="scrollIndicator"></div>
-
-<header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="logo"><img src="logo..jpg" alt="Logo"><h1>Pius’ Hemophilia Chronicles</h1></a>
-    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">Menu</button>
-    <nav class="nav-main">
-      <a href="index.html">Home</a>
+    <a href="index.html" class="logo"><img src="logo..jpg" alt="" width="44" height="44"><span>Pius’ Hemophilia<br>Chronicles</span></a>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav-main" id="site-nav" aria-label="Main">
       <a href="About.html">About</a>
-      <div class="mega-container">
-        <div class="mega-toggle" tabindex="0" aria-expanded="false">Explore</div>
-        <div class="mega-menu">
-          <div class="mega-grid">
-            <div class="mega-col"><h4>Learn</h4><ul>
-              <li><a href="Program.html">Programs</a><p>Educational initiatives</p></li>
-              <li><a href="Pyscho_education.html">Psycho-Education</a><p>Understanding disorders</p></li>
-              <li><a href="Resources.html">Resources</a><p>Guides & videos</p></li>
-            </ul></div>
-            <div class="mega-col"><h4>Connect</h4><ul>
-              <li><a href="Impact_Advocacy.html">Impact</a><p>Our advocacy work</p></li>
-              <li><a href="Partnership.html">Partnerships</a><p>Collaborate with us</p></li>
-            </ul></div>
-            <div class="mega-col"><h4>Get Involved</h4><ul>
-              <li><a href="Stories-Contact.html">Contact</a><p>Reach our team</p></li>
-              <li><a href="Join.html">Join Movement</a><p>Stay updated</p></li>
-            </ul></div>
-          </div>
-        </div>
-      </div>
-      <a href="Stories-Contact.html">Stories</a>
-      <a href="Stories-Contact.html">Contact</a>
+      <a href="Program.html">Programs</a>
+      <details class="nav-drop"><summary>Learn</summary><div class="nav-drop-panel"><a href="Pyscho_education.html">Psycho-education hub</a><a href="What's_haemo.html">What is haemophilia?</a><a href="Mental_health&amp;coping.html">Mental health and coping</a><a href="Family_dynamics.html">Family dynamics</a><a href="Self_advocacy_skills.html">Self-advocacy skills</a><a href="Stigma&amp;misconceptions.html">Stigma and misconceptions</a><a href="Peer_network.html" aria-current="page">Peer support networks</a><a href="Patient-handbook.html">Patient handbook</a><a href="Resources.html">All resources</a></div></details>
+      <a href="Impact_Advocacy.html">Impact</a>
+      <a href="Stories-Contact.html">Stories and contact</a>
+      <a class="cta-join-mobile" href="Join.html">Join the movement</a>
     </nav>
-    <a href="Join.html" class="cta-join">Join the Movement</a>
+    <a href="Join.html" class="cta-join">Join the movement</a>
   </div>
 </header>
 
-<main class="hero">
+<main class="hero" id="main">
   <div class="container fade-in">
     <h1>Peer Support Networks for Blood Disorders</h1>
     <p>You are NOT alone. Join 5,000+ Kenyans living boldly with haemophilia, sickle cell, VWD through WhatsApp groups, meetups, camps, and women’s circles – November 2025 updated.</p>
@@ -136,6 +64,9 @@
         <a href="https://chat.whatsapp.com/Gf8RdDCAz252QgBOhZ1iUV" class="join-btn">Join WhatsApp</a>
       </div>
 
+    </div>
+  </div>
+
   <div class="content-section testimony">
     <p>“I was suicidal after diagnosis. Joined the WhatsApp group at 2 AM. By 8 AM, 47 messages of hope. Today I’m a peer mentor.” – Mercy, 29, Nairobi</p>
   </div>
@@ -158,37 +89,42 @@
   </div>
 </section>
 
-<footer>
+<footer class="site-footer">
+  <div class="shuka" aria-hidden="true"></div>
   <div class="container">
     <div class="footer-grid">
-      <div class="footer-col"><h4>Pius’ Hemophilia Chronicles</h4><p>Connecting patients through stories of strength.</p>
-        <div class="social"><a href="#" aria-label="Facebook">FB</a><a href="#" aria-label="YouTube">YT</a><a href="#" aria-label="WhatsApp">WA</a></div>
+      <div class="footer-col">
+        <h4>Pius’ Hemophilia Chronicles</h4>
+        <p>Stories, teaching and peer support for people with hemophilia and other bleeding disorders, and the families who care for them.</p>
+        <div class="social">
+          <a href="https://youtube.com/@howtohemoshujaa?si=JUFe63hnRi-caVqZ">YouTube</a>
+          <a href="https://www.instagram.com/hemoshujaa?igsh=MXJiem5xeWZoandvNA==">Instagram</a>
+          <a href="https://www.facebook.com/share/1CcF64c83S/">Facebook</a>
+          <a href="https://x.com/PiusAsimuge?t=WxspgUe8E_n7e6jBggN6xg&amp;s=09">X</a>
+          <a href="https://wa.me/message/43BNLBKQJHZPJ1">WhatsApp</a>
+        </div>
       </div>
-      <div class="footer-col"><h4>Quick Links</h4>
-        <a href="index.html">Home</a><a href="Program.html">Programs</a><a href="Resources.html">Resources</a><a href="Stories-Contact.html">Contact</a>
+      <div class="footer-col">
+        <h4>Explore</h4>
+        <a href="About.html">About Pius</a>
+        <a href="Program.html">Programs</a>
+        <a href="Resources.html">Resources</a>
+        <a href="Partnership.html">Partnerships</a>
+        <a href="Stories-Contact.html">Stories and contact</a>
       </div>
-      <div class="footer-col"><h4>Contact</h4>
+      <div class="footer-col">
+        <h4>Contact</h4>
         <a href="mailto:piusopalakadi024@gmail.com">piusopalakadi024@gmail.com</a>
         <a href="tel:+254796687926">+254 796 687 926</a>
+        <a href="Join.html">Join the movement</a>
       </div>
     </div>
-    <div class="footer-bottom">© <span id="year"></span> Pius’ Hemophilia Chronicles. All rights reserved.</div>
+    <div class="footer-bottom">© <span id="year">2026</span> Pius’ Hemophilia Chronicles. All rights reserved.</div>
   </div>
 </footer>
+<script src="assets/site.js" defer></script>
 
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  window.addEventListener('scroll', () => {
-    const percent = (window.scrollY / (document.body.offsetHeight - window.innerHeight)) * 100;
-    document.getElementById('scrollIndicator').style.width = percent + '%';
-  });
-  const hamburger = document.querySelector('.hamburger');
-  const nav = document.querySelector('.nav-main');
-  hamburger.addEventListener('click', () => {
-    const expanded = nav.classList.toggle('active');
-    hamburger.setAttribute('aria-expanded', expanded);
-    hamburger.textContent = expanded ? 'Close' : 'Menu';
-  });
   document.querySelectorAll('.mega-col h4').forEach(h => {
     h.addEventListener('click', () => {
       if (window.innerWidth <= 768) h.parentElement.classList.toggle('active');

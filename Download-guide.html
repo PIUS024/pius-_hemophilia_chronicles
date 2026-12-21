@@ -13,103 +13,68 @@
   <meta property="og:url" content="https://piushemophilachronicles.org/download-guide.html" />
   <meta property="og:type" content="website" />
   <link rel="canonical" href="https://piushemophilachronicles.org/download-guide.html" />
-  <link rel="icon" type="image/png" href="/assets/favicon.png" />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="assets/site.css" />
   <style>
-    :root{--primary:#b22222;--primary-light:#ef5350;--accent:#1b5e20;--muted:#f5f5f5;--text:#222;--muted-text:#555;--radius:16px;--shadow:0 12px 40px rgba(0,0,0,.15);--transition:all .4s ease;--max-width:1300px;--font:"Inter",system-ui,sans-serif}
-    *{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--font);line-height:1.7;color:var(--text);background:linear-gradient(135deg,#fff 0%,#fdf2f2 100%);overflow-x:hidden}
-    .container{max-width:var(--max-width);margin:0 auto;padding:0 20px}img{max-width:100%;height:auto;display:block}
-    header{background:rgba(255,255,255,.95);backdrop-filter:blur(12px);position:sticky;top:0;z-index:1000;box-shadow:0 4px 30px rgba(0,0,0,.1)}
-    .header-inner{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:20px;padding:16px 20px}
-    .logo{display:flex;align-items:center;gap:14px;text-decoration:none}
-    .logo img{height:56px;width:56px;object-fit:contain;border-radius:12px}
-    .logo h1{font-size:1.25rem;margin:0;color:var(--primary);font-weight:900}
-    .nav-main{display:flex;gap:16px;align-items:center}
-    .nav-main a{padding:12px 20px;border-radius:10px;text-decoration:none;color:var(--muted-text);font-weight:700;transition:var(--transition);font-size:.95rem}
-    .nav-main a:hover,.nav-main a.active{background:#fdf2f2;color:var(--primary)}
-    .cta-download{background:var(--primary);color:#fff;padding:14px 28px;border-radius:12px;text-decoration:none;font-weight:800;box-shadow:0 6px 20px rgba(178,34,34,.4)}
-    .hamburger{display:none;font-size:1.8rem;background:none;border:none;cursor:pointer;color:var(--text)}
-    @media(max-width:992px){.nav-main{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px;box-shadow:var(--shadow);border-radius:0 0 16px 16px}
-      .nav-main.active{display:flex}.hamburger{display:block}}
-    .hero{min-height:100vh;display:flex;align-items:center;background:linear-gradient(135deg,rgba(178,34,34,.92) 0%,rgba(27,94,32,.92) 100%),url('/assets/guide-hero.jpg') center/cover no-repeat;color:#fff;padding:80px 0;position:relative}
-    .hero::before{content:'';position:absolute;insets:0;background:radial-gradient(circle at 20% 80%,rgba(255,255,255,.15) 0%,transparent 50%);pointer-events:none}
-    .hero-content{max-width:800px}
-    .hero h1{font-size:clamp(2.8rem,8vw,5.5rem);margin-bottom:24px;font-weight:900;line-height:1.1;letter-spacing:-1px;text-shadow:0 4px 20px rgba(0,0,0,.5)}
-    .hero p{font-size:1.3rem;max-width:700px;margin-bottom:36px;opacity:.95;line-height:1.6}
-    .download-cta{display:inline-flex;align-items:center;gap:16px;padding:20px 40px;background:#fff;color:var(--primary);border-radius:20px;font-weight:900;font-size:1.4rem;text-decoration:none;box-shadow:0 20px 50px rgba(0,0,0,.3);transition:var(--transition)}
-    .download-cta:hover{transform:translateY(-8px);box-shadow:0 30px 70px rgba(0,0,0,.4)}
-    .download-cta svg{width:48px;height:48px}
-    .stats-bar{background:rgba(255,255,255,.12);backdrop-filter:blur(10px);padding:20px 0;margin-top:60px;border-radius:20px}
-    .stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:32px;text-align:center}
-    .stat-number{font-size:2.8rem;font-weight:900;margin-bottom:8px}
-    .stat-label{font-size:1rem;opacity:.9;text-transform:uppercase;letter-spacing:2px}
-    section{padding:100px 0}.section-title{font-size:3rem;color:var(--primary);text-align:center;margin-bottom:24px;font-weight:900}
-    .section-subtitle{max-width:900px;margin:0 auto 60px;color:var(--muted-text);font-size:1.3rem;text-align:center;line-height:1.7}
-    .preview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:32px;margin:80px 0}
-    .preview-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:var(--transition)}
-    .preview-card:hover{transform:translateY(-12px);box-shadow:0 30px 60px rgba(0,0,0,.2)}
-    .preview-img{height:400px;overflow:hidden}
-    .preview-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
-    .preview-card:hover .preview-img img{transform:scale(1.1)}
-    .preview-content{padding:32px}
-    .preview-content h3{font-size:1.5rem;color:var(--primary);margin-bottom:16px;font-weight:800}
-    .check-list{list-style:none;padding:0;margin:24px 0}
-    .check-list li{position:relative;padding-left:36px;margin-bottom:16px;font-size:1.1rem;color:var(--muted-text)}
-    .check-list li::before{content:'Checkmark';position:absolute;left:0;top:2px;color:var(--accent);font-weight:900;font-size:1.3rem}
-    .testimonials{background:linear-gradient(135deg,#f8fff8,#fff);padding:100px 0;border-radius:40px;margin:80px 0}
-    .testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:40px}
-    .testimonial-card{background:#fff;padding:40px;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,.1);font-style:italic;position:relative}
-    .testimonial-card::before{content:'Open Quote';position:absolute;top:-20px;left:30px;font-size:6rem;color:var(--primary-light);opacity:.2}
-    .testimonial-author{margin-top:24px;font-weight:700;color:var(--primary);font-style:normal;font-size:1.1rem}
-    .faq-section{background:#fff;padding:100px 0;border-radius:40px;margin:80px 0}
-    .faq-grid{display:grid;gap:24px;max-width:900px;margin:0 auto}
-    .faq-item{background:#fdf2f2;padding:28px;border-radius:16px;cursor:pointer;transition:var(--transition)}
-    .faq-item:hover{background:#ffebee}
-    .faq-question{font-size:1.3rem;font-weight:800;color:var(--primary);display:flex;justify-content:space-between;align-items:center}
-    .faq-question::after{content:'Down Arrow';font-size:1.5rem;transition:transform .3s ease}
-    .faq-item.active .faq-question::after{transform:rotate(180deg)}
-    .faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease;padding-top:0}
-    .faq-item.active .faq-answer{max-height:300px;padding-top:16px}
-    .final-cta{background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;padding:100px 0;border-radius:40px;margin:100px 0;text-align:center}
-    .final-cta h2{font-size:3.5rem;margin-bottom:24px;font-weight:900}
-    .final-cta p{font-size:1.4rem;max-width:800px;margin:0 auto 40px;opacity:.95}
-    .fade-in{opacity:0;transform:translateY(40px);transition:opacity .8s ease,transform .8s ease}
-    .fade-in.visible{opacity:1;transform:translateY(0)}
-    .scroll-indicator{position:fixed;top:0;left:0;height:5px;background:linear-gradient(90deg,var(--primary),var(--accent));width:0%;z-index:1001;transition:width .2s}
-    footer{background:#111;color:#ddd;padding:80px 0 30px}
-    .footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px;margin-bottom:50px}
-    .footer-col h4{color:#fff;margin-bottom:20px;font-size:1.3rem}
-    .footer-col a{color:#aaa;text-decoration:none;display:block;margin-bottom:12px;transition:var(--transition)}
-    .footer-col a:hover{color:#fff;transform:translateX(4px)}
-    .social{display:flex;gap:16px;margin-top:20px}
-    .social a{width:48px;height:48px;background:#333;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;transition:var(--transition)}
-    .social a:hover{background:var(--primary);transform:translateY(-4px)}
-    .footer-bottom{text-align:center;padding-top:30px;border-top:1px solid #333;font-size:.95rem;color:#777}
-    .badge-trusted{background:var(--accent);color:#fff;padding:8px 16px;border-radius:50px;font-size:.85rem;font-weight:700;display:inline-block;margin-top:16px}
-  </style>
+.cta-download{background:var(--primary);color:#fff;padding:14px 28px;border-radius:12px;text-decoration:none;font-weight:800;box-shadow:0 6px 20px rgba(178,34,34,.4)}
+.download-cta{display:inline-flex;align-items:center;gap:16px;padding:20px 40px;background:#fff;color:var(--primary);border-radius:20px;font-weight:900;font-size:1.4rem;text-decoration:none;box-shadow:0 20px 50px rgba(0,0,0,.3);transition:var(--transition)}
+.download-cta:hover{transform:translateY(-8px);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+.download-cta svg{width:48px;height:48px}
+.stats-bar{background:rgba(255,255,255,.12);backdrop-filter:blur(10px);padding:20px 0;margin-top:60px;border-radius:20px}
+.stats-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:32px;text-align:center}
+.stat-number{font-size:2.8rem;font-weight:900;margin-bottom:8px}
+.stat-label{font-size:1rem;opacity:.9;text-transform:uppercase;letter-spacing:2px}
+.preview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:32px;margin:80px 0}
+.preview-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:var(--transition)}
+.preview-card:hover{transform:translateY(-12px);box-shadow:0 30px 60px rgba(0,0,0,.2)}
+.preview-img{height:400px;overflow:hidden}
+.preview-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.preview-card:hover .preview-img img{transform:scale(1.1)}
+.preview-content{padding:32px}
+.preview-content h3{font-size:1.5rem;color:var(--primary);margin-bottom:16px;font-weight:800}
+.check-list{list-style:none;padding:0;margin:24px 0}
+.check-list li{position:relative;padding-left:36px;margin-bottom:16px;font-size:1.1rem;color:var(--muted-text)}
+.check-list li::before{content:'\2713';position:absolute;left:0;top:2px;color:var(--accent);font-weight:900;font-size:1.3rem}
+.testimonials{background:linear-gradient(135deg,#f8fff8,#fff);padding:100px 0;border-radius:40px;margin:80px 0}
+.testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:40px}
+.testimonial-card{background:#fff;padding:40px;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,.1);font-style:italic;position:relative}
+.testimonial-card::before{content:'\201C';position:absolute;top:-20px;left:30px;font-size:6rem;color:var(--primary-light);opacity:.2}
+.testimonial-author{margin-top:24px;font-weight:700;color:var(--primary);font-style:normal;font-size:1.1rem}
+.faq-section{background:#fff;padding:100px 0;border-radius:40px;margin:80px 0}
+.faq-grid{display:grid;gap:24px;max-width:900px;margin:0 auto}
+.faq-item{background:#fdf2f2;padding:28px;border-radius:16px;cursor:pointer;transition:var(--transition)}
+.faq-item:hover{background:#ffebee}
+.faq-question{font-size:1.3rem;font-weight:800;color:var(--primary);display:flex;justify-content:space-between;align-items:center}
+.faq-question::after{content:'Down Arrow';font-size:1.5rem;transition:transform .3s ease}
+.faq-item.active .faq-question::after{transform:rotate(180deg)}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease;padding-top:0}
+.faq-item.active .faq-answer{max-height:300px;padding-top:16px}
+.final-cta{background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;padding:100px 0;border-radius:40px;margin:100px 0;text-align:center}
+.final-cta h2{font-size:3.5rem;margin-bottom:24px;font-weight:900}
+.final-cta p{font-size:1.4rem;max-width:800px;margin:0 auto 40px;opacity:.95}
+.badge-trusted{background:var(--accent);color:#fff;padding:8px 16px;border-radius:50px;font-size:.85rem;font-weight:700;display:inline-block;margin-top:16px}
+</style>
 </head>
 <body>
-<div class="scroll-indicator" id="scrollIndicator"></div>
-
-<header>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="logo">
-      <img src="logo..jpg" alt="Pius Hemophilia Chronicles Logo">
-      <h1>Pius’ Hemophilia Chronicles</h1>
-    </a>
-    <button class="hamburger" aria-label="Toggle menu">Menu</button>
-    <nav class="nav-main">
-      <a href="index.html">Home</a>
-      <a href="About.html">About Pius</a>
-      <a href="Stories-Contact.html">Voices of Shujaa</a>
-      <a href="Pyscho_education.html">Psycho-Education</a>
-      <a href="Stories-Contact.html">24/7 Support</a>
+    <a href="index.html" class="logo"><img src="logo..jpg" alt="" width="44" height="44"><span>Pius’ Hemophilia<br>Chronicles</span></a>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav-main" id="site-nav" aria-label="Main">
+      <a href="About.html">About</a>
+      <a href="Program.html">Programs</a>
+      <details class="nav-drop"><summary>Learn</summary><div class="nav-drop-panel"><a href="Pyscho_education.html">Psycho-education hub</a><a href="What's_haemo.html">What is haemophilia?</a><a href="Mental_health&amp;coping.html">Mental health and coping</a><a href="Family_dynamics.html">Family dynamics</a><a href="Self_advocacy_skills.html">Self-advocacy skills</a><a href="Stigma&amp;misconceptions.html">Stigma and misconceptions</a><a href="Peer_network.html">Peer support networks</a><a href="Patient-handbook.html">Patient handbook</a><a href="Resources.html">All resources</a></div></details>
+      <a href="Impact_Advocacy.html">Impact</a>
+      <a href="Stories-Contact.html">Stories and contact</a>
+      <a class="cta-join-mobile" href="Join.html">Join the movement</a>
     </nav>
-    <a href="#download" class="cta-download">Download FREE Guide</a>
+    <a href="Join.html" class="cta-join">Join the movement</a>
   </div>
 </header>
 
-<main class="hero">
+<main class="hero" id="main">
   <div class="container hero-content fade-in">
     <h1>FREE<br>Psycho-Education Guide</h1>
     <p>48-page masterpiece for Kenyan families living with Haemophilia, SCD, VWD. <strong>12,847 downloads</strong> in 31 days. Used in 42 counties. <strong>100% FREE forever.</strong></p>
@@ -198,7 +163,7 @@
   <div class="container fade-in">
     <h2>Download Your FREE Copy Now</h2>
     <p>12,847 Kenyan families already have it. <strong>Be the next warrior to get empowered.</strong></p>
-    <a href="/downloads/psycho-education-guide-2025.pdf" class="download-cta" download>
+    <a href="Psycho-Education Guide PDF.pdf" class="download-cta" download>
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
       DOWNLOAD FREE PDF (48 Pages • 12 MB)
     </a>
@@ -206,42 +171,42 @@
   </div>
 </section>
 
-<footer>
+<footer class="site-footer">
+  <div class="shuka" aria-hidden="true"></div>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
         <h4>Pius’ Hemophilia Chronicles</h4>
-        <p>12,847 warriors. One mission: Zero preventable suffering.</p>
+        <p>Stories, teaching and peer support for people with hemophilia and other bleeding disorders, and the families who care for them.</p>
         <div class="social">
-          <a href="#" aria-label="Facebook">FB</a>
-          <a href="https://youtube.com/@voicesofshujaa" target="_blank" aria-label="YouTube">YT</a>
-          <a href="https://wa.me/254796687926" target="_blank" aria-label="WhatsApp">WA</a>
+          <a href="https://youtube.com/@howtohemoshujaa?si=JUFe63hnRi-caVqZ">YouTube</a>
+          <a href="https://www.instagram.com/hemoshujaa?igsh=MXJiem5xeWZoandvNA==">Instagram</a>
+          <a href="https://www.facebook.com/share/1CcF64c83S/">Facebook</a>
+          <a href="https://x.com/PiusAsimuge?t=WxspgUe8E_n7e6jBggN6xg&amp;s=09">X</a>
+          <a href="https://wa.me/message/43BNLBKQJHZPJ1">WhatsApp</a>
         </div>
-      sets>
-      <div class="footer-col">
-        <h4>Quick Links</h4>
-        <a href="Stories-Contact.html">Voices of Shujaa</a>
-        <a href="Join.html">Join Movement</a>
-        <a href="Stories-Contact.html">Emergency Support</a>
       </div>
       <div class="footer-col">
-        <h4>Emergency 24/7</h4>
-        <a href="tel:+254796687926">Call Pius: +254 796 687 926</a>
-        <a href="mailto:piusopalakadi024@gmail.com">Email Support</a>
+        <h4>Explore</h4>
+        <a href="About.html">About Pius</a>
+        <a href="Program.html">Programs</a>
+        <a href="Resources.html">Resources</a>
+        <a href="Partnership.html">Partnerships</a>
+        <a href="Stories-Contact.html">Stories and contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="mailto:piusopalakadi024@gmail.com">piusopalakadi024@gmail.com</a>
+        <a href="tel:+254796687926">+254 796 687 926</a>
+        <a href="Join.html">Join the movement</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      © <span id="year"></span> Pius’ Hemophilia Chronicles – Nairobi, Kenya • Updated November 12, 2025 02:11 PM EAT
-    </div>
+    <div class="footer-bottom">© <span id="year">2026</span> Pius’ Hemophilia Chronicles. All rights reserved.</div>
   </div>
 </footer>
+<script src="assets/site.js" defer></script>
 
 <script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-  window.addEventListener('scroll', () => {
-    const percent = (window.scrollY / (document.body.offsetHeight - window.innerHeight)) * 100;
-    document.getElementById('scrollIndicator').style.width = percent + '%';
-  });
 
   // Counter animation
   const counters = document.querySelectorAll('[data-target]');
