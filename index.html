@@ -1,145 +1,112 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="en" class="no-js">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pius' Hemophilia Chronicles | Hemophilia care taught by people who live with it</title>
-  <meta name="description" content="Peer teaching, stories and free guides for people with hemophilia and their families in Kenya. Learn to infuse, manage bleeds and speak up for your care." />
-  <meta property="og:title" content="Pius' Hemophilia Chronicles" />
-  <meta property="og:description" content="Hemophilia care taught by people who live with it. Free guides, peer support and stories from Kenya." />
-  <meta property="og:image" content="https://piushemophilachronicles.org/assets/og-image.jpg" />
-  <meta property="og:url" content="https://piushemophilachronicles.org" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="canonical" href="https://piushemophilachronicles.org" />
-  <link rel="icon" type="image/png" href="assets/favicon.png" />
-  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="assets/site.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voices of Shujaa | Blood disorder peer support and advocacy in Kenya</title>
+  <meta name="description" content="Peer counselling, advocacy and training for people with haemophilia, sickle cell disease and other blood disorders in Kenya, led by people who live with them.">
+  <meta property="og:title" content="Voices of Shujaa | Blood disorder peer support and advocacy in Kenya">
+  <meta property="og:description" content="Peer counselling, advocacy and training for people with haemophilia, sickle cell disease and other blood disorders in Kenya, led by people who live with them.">
+  <meta property="og:image" content="https://pius024.github.io/pius-_hemophilia_chronicles/assets/og-image.jpg">
+  <meta property="og:url" content="https://pius024.github.io/pius-_hemophilia_chronicles/">
+  <link rel="canonical" href="https://pius024.github.io/pius-_hemophilia_chronicles/">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
+<div class="care-bar"><p class="container"><strong>Serious bleed or head injury?</strong> Go to your nearest hospital now.</p></div>
 <header class="site-header">
   <div class="container header-inner">
-    <a href="index.html" class="logo"><img src="logo..jpg" alt="" width="44" height="44"><span>Pius’ Hemophilia<br>Chronicles</span></a>
+    <a href="index.html" class="logo" aria-label="Voices of Shujaa, home"><svg class="brand-mark" viewBox="0 0 100 114" aria-hidden="true"><path fill="#d3202a" d="M50 0a50 50 0 0 1 17 97L41 114 38 98.500A50 50 0 0 1 50 0Z"/><circle cx="50" cy="50" r="37" fill="#021a1a"/><circle cx="50" cy="40" r="12" fill="#fff"/><path fill="#fff" d="M26 72a24 19 0 0 1 48 0 37 37 0 0 1-48 0Z"/></svg><span><b>Voices</b> of<br>Shujaa</span></a>
+    <button class="search-btn" type="button" data-open>Search</button>
     <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav-main" id="site-nav" aria-label="Main">
-      <a href="About.html">About</a>
-      <a href="Program.html">Programs</a>
-      <details class="nav-drop"><summary>Learn</summary><div class="nav-drop-panel"><a href="Pyscho_education.html">Psycho-education hub</a><a href="What's_haemo.html">What is haemophilia?</a><a href="Mental_health&amp;coping.html">Mental health and coping</a><a href="Family_dynamics.html">Family dynamics</a><a href="Self_advocacy_skills.html">Self-advocacy skills</a><a href="Stigma&amp;misconceptions.html">Stigma and misconceptions</a><a href="Peer_network.html">Peer support networks</a><a href="Patient-handbook.html">Patient handbook</a><a href="Resources.html">All resources</a></div></details>
+      <details class="nav-drop"><summary>Get support</summary><div class="nav-drop-panel"><a href="Peer_network.html">Talk to a peer</a><a href="Join.html">Join the community</a><a href="What's_haemo.html">I was just diagnosed</a><a href="Family_dynamics.html">For parents and families</a><a href="Stories-Contact.html">Stories and contact</a></div></details>
+      <details class="nav-drop"><summary>Learn</summary><div class="nav-drop-panel"><a href="What's_haemo.html">What is haemophilia?</a><a href="Patient-handbook.html">Patient handbook</a><a href="Mental_health&amp;coping.html">Mental health and coping</a><a href="Self_advocacy_skills.html">Self-advocacy skills</a><a href="Stigma&amp;misconceptions.html">Stigma and misconceptions</a><a href="Pyscho_education.html">Psycho-education hub</a><a href="Resources.html">All resources</a></div></details>
+      <a href="Program.html">Programmes</a>
       <a href="Impact_Advocacy.html">Impact</a>
-      <a href="Stories-Contact.html">Stories and contact</a>
-      <a class="cta-join-mobile" href="Join.html">Join the movement</a>
+      <a href="About.html">About</a>
+      <a class="nav-fund" href="Fund.html">Fund our work</a>
     </nav>
-    <a href="Join.html" class="cta-join">Join the movement</a>
   </div>
 </header>
+<dialog class="search-box" id="search" aria-label="Search the site">
+  <div class="search-head"><label for="search-input">What are you looking for?</label><button class="search-btn" type="button" id="search-close">Close</button></div>
+  <input class="field" id="search-input" type="search" autocomplete="off" placeholder="Try school, infusion or grants">
+  <p id="search-status" role="status"></p>
+  <ul id="search-results"></ul>
+</dialog>
 
 <main id="main">
+<section class="vs-hero"><div class="container vs-hero-grid">
+  <div>
+    <h1>No one should face a blood disorder alone</h1>
+    <p class="lede">Voices of Shujaa offers peer counselling, advocacy and training for people with haemophilia, sickle cell disease and other blood disorders in Kenya. It is led by people who live with them.</p>
+    <div class="actions"><a class="btn" href="Peer_network.html">Talk to a peer</a><a class="btn btn-outline" href="Fund.html">Fund our work</a></div>
+  </div>
+  <figure class="bubble"><svg viewBox="0 0 100 113" aria-hidden="true"><path fill="#d3202a" d="M50 0a50 50 0 0 1 17 97L41 113 38 98.500A50 50 0 0 1 50 0Z"/></svg><img src="assets/img/infusion-camp.jpg" alt="Pius practising self-infusion at Shuja Pride Camp while others look on" style="object-position:32% 30%" fetchpriority="high"></figure>
+</div></section>
 
-  <section class="home-hero">
-    <div class="container home-hero-grid">
-      <div>
-        <h1>Hemophilia care, taught by people who live with it</h1>
-        <p class="lede">Pius Opalakadi has severe haemophilia B. He built free guides, peer support and a video channel so families across Kenya can learn to infuse, handle bleeds and speak up for their care.</p>
-        <div class="hero-actions">
-          <a class="btn" href="What's_haemo.html">Start with the basics</a>
-          <a class="btn btn-outline" href="Join.html">Join the community</a>
-        </div>
-      </div>
-      <figure class="hero-photo">
-        <img src="assets/img/infusion-camp.jpg" width="1400" height="933" alt="Pius at a table setting up infusion supplies while a young camper watches, both wearing Shuja Pride Camp 2024 shirts" fetchpriority="high" />
-        <figcaption>Infusion practice at Shuja Pride Camp, 2024</figcaption>
-      </figure>
-    </div>
-  </section>
-  <div class="shuka" aria-hidden="true"></div>
+<section class="sec tint"><div class="container">
+  <div class="sec-head"><h2>What brings you here today?</h2></div>
+  <div class="finder"><div class="finder-tabs" role="tablist" aria-orientation="vertical" aria-label="What brings you here"><button type="button" role="tab" id="t0" aria-controls="p0">I live with a blood disorder</button><button type="button" role="tab" id="t1" aria-controls="p1">I care for someone who does</button><button type="button" role="tab" id="t2" aria-controls="p2">I’m a health worker or teacher</button><button type="button" role="tab" id="t3" aria-controls="p3">I want to fund or partner</button></div><div><div class="finder-panel" role="tabpanel" id="p0" aria-labelledby="t0"><h3>I live with a blood disorder</h3><ul class="link-list"><li><a href="Peer_network.html">Talk to a peer<span>Someone who knows what a bleed or a crisis feels like</span></a></li><li><a href="What's_haemo.html">Understand haemophilia<span>Types, symptoms and treatment in plain words</span></a></li><li><a href="Patient-handbook.html">Open the patient handbook<span>Infusion, emergencies, school and work</span></a></li><li><a href="Self_advocacy_skills.html">Speak up for your care<span>Words you can use at school, work and hospital</span></a></li></ul></div><div class="finder-panel" role="tabpanel" id="p1" aria-labelledby="t1"><h3>I care for someone who does</h3><ul class="link-list"><li><a href="Family_dynamics.html">Read the family guide<span>For parents, partners, brothers and sisters</span></a></li><li><a href="Join.html">Meet other families<span>Join the community on WhatsApp, free</span></a></li><li><a href="Mental_health&amp;coping.html">Look after your own mind too<span>Coping with worry, guilt and tiredness</span></a></li></ul></div><div class="finder-panel" role="tabpanel" id="p2" aria-labelledby="t2"><h3>I’m a health worker or teacher</h3><ul class="link-list"><li><a href="Program.html#iecho">Learn with us on iECHO<span>Online sessions built around real cases</span></a></li><li><a href="Stigma&amp;misconceptions.html">Know the myths your patients hear<span>And the facts to answer them with</span></a></li><li><a href="Stories-Contact.html">Book a talk<span>For a school, clinic, church or conference</span></a></li></ul></div><div class="finder-panel" role="tabpanel" id="p3" aria-labelledby="t3"><h3>I want to fund or partner</h3><ul class="link-list"><li><a href="Fund.html">See what funding pays for<span>By programme, with what we report back</span></a></li><li><a href="Impact_Advocacy.html">See the work so far<span>Results and photographs</span></a></li><li><a href="Partnership.html">Meet our partners<span>And find out how to become one</span></a></li></ul></div></div></div>
+</div></section>
 
-  <section class="home-section">
-    <div class="container">
-      <div class="section-head">
-        <h2>Where are you in your care?</h2>
-        <p>Pick the line that sounds like you. Each one opens a plain-language guide.</p>
-      </div>
-      <ul class="paths">
-        <li><a href="What's_haemo.html"><span class="who">I was just diagnosed</span><span class="what">What haemophilia is, how it is inherited and what changes day to day.</span><span class="go">Read the basics</span></a></li>
-        <li><a href="Patient-handbook.html"><span class="who">I'm learning to infuse at home</span><span class="what">The patient handbook covers preparation, technique and when to seek help.</span><span class="go">Open the handbook</span></a></li>
-        <li><a href="Family_dynamics.html"><span class="who">I'm caring for a child</span><span class="what">How inherited blood disorders affect parents, siblings and family decisions.</span><span class="go">Read for families</span></a></li>
-        <li><a href="Self_advocacy_skills.html"><span class="who">I want to speak up for my care</span><span class="what">Scripts and skills for clinics, schools and workplaces.</span><span class="go">Build your skills</span></a></li>
-        <li><a href="Stories-Contact.html"><span class="who">I want to hear from others</span><span class="what">Patients and caregivers tell their own stories in Voices of Shujaa.</span><span class="go">Read the stories</span></a></li>
-      </ul>
-    </div>
-  </section>
+<section class="sec"><div class="container">
+  <div class="sec-head"><h2>What we do</h2><p>Four programmes, each shaped by people who have lived it.</p></div>
+  <div class="prog">
+    <article><img src="assets/img/pius-speaking.jpg" alt="Pius speaking to a group at camp" loading="lazy"><h3><a href="Program.html#peer">Shujaa peer counselling</a></h3><p>One-to-one support and group meetings with trained peers who have a blood disorder themselves.</p></article>
+    <article><img src="assets/img/kha-conversation.jpg" alt="Two men talking in front of a Kenya Haemophilia Association banner" loading="lazy" style="object-position:50% 25%"><h3><a href="Program.html#advocacy">Blood disorders advocacy</a></h3><p>Taking patients’ experience to hospitals, schools and decision makers, and teaching people to speak up for themselves.</p></article>
+    <article><img src="assets/img/scdhc-conference.jpg" alt="Delegates standing on stage at the SCDHC conference" loading="lazy"><h3><a href="Program.html#iecho">iECHO learning programme</a></h3><p>Online sessions where health workers and peers learn from real cases, so good care reaches further than the big hospitals.</p></article>
+    <article><img src="assets/img/pius-stage.jpg" alt="Pius speaking on stage with a microphone" loading="lazy"><h3><a href="Program.html#stories">Stories and how-to videos</a></h3><p>People telling their own stories on Voices of Shujaa, and practical lessons on How to HemoShujaa.</p></article>
+  </div>
+</div></section>
 
-  <section class="home-section band-deep">
-    <div class="container story-grid">
-      <img src="assets/img/pius-speaking.jpg" width="1200" height="800" loading="lazy" alt="Pius speaking into a microphone to a group at a patient meeting" />
-      <div>
-        <blockquote class="pullquote">“Haemophilia didn’t break me. It built me into the strongest version of myself.”</blockquote>
-        <p class="pullquote-by">Pius Opalakadi, founder</p>
-        <p>Pius was born with severe haemophilia B in Busia. In 2022 he began filming himself learning to self-infuse and posting the videos as How to HemoShujaa. Families now use them to learn at home.</p>
-        <a class="btn btn-outline" href="About.html">Read Pius’s story</a>
-      </div>
-    </div>
-  </section>
+<section class="sec dark speaks"><div class="container gap-grid">
+  <div>
+    <h2>Most men with haemophilia in Kenya have not been identified</h2>
+    <p class="lede">About 5,500 men are estimated to live with haemophilia in Kenya. Only about 1,000 have been identified. Each dot is 100 people.</p>
+    <p class="source">Estimate published by <a href="https://www.ampathkenya.org/news-blog-feed/2025/7/11/partnership-creates-lasting-impact-for-blood-disorders-care">AMPATH Kenya, July 2025</a>.</p>
+    <div class="actions"><a class="btn" href="Fund.html">Help us reach them</a></div>
+  </div>
+  <div class="dots" role="img" aria-label="55 dots, 10 filled in: about 1,000 of 5,500 men identified"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div></section>
 
-  <section class="home-section">
-    <div class="container">
-      <div class="section-head">
-        <h2>Three ways we help</h2>
-      </div>
-      <div class="programs">
-        <article>
-          <h3>Voices of Shujaa</h3>
-          <p>Patients and caregivers share their own stories on camera, which helps cut through stigma and shows newly diagnosed families what is possible.</p>
-          <a href="https://www.youtube.com/@voicesofshujaa">Watch on YouTube</a>
-        </article>
-        <article>
-          <h3>How to HemoShujaa</h3>
-          <p>Step-by-step videos on infusion, exercise, daily living and managing your health, filmed by someone who does it himself.</p>
-          <a href="https://www.youtube.com/@howtohemoshujaa">Watch on YouTube</a>
-        </article>
-        <article>
-          <h3>Peer support</h3>
-          <p>One-to-one guidance and community meetups led by counselors with lived experience of a bleeding disorder.</p>
-          <a href="Peer_network.html">See how peer support works</a>
-        </article>
-      </div>
-    </div>
-  </section>
+<section class="sec"><div class="container two" style="align-items:center">
+  <figure class="bubble"><svg viewBox="0 0 100 113" aria-hidden="true"><path fill="#d3202a" d="M50 0a50 50 0 0 1 17 97L41 113 38 98.500A50 50 0 0 1 50 0Z"/></svg><img src="assets/img/pius-portrait.jpg" alt="Portrait of Pius Opalakadi in a Shujaa Pride Camp shirt" style="object-position:50% 20%" loading="lazy"></figure>
+  <div>
+    <p class="quote">“Haemophilia didn’t break me. It built me into the strongest version of myself.”</p>
+    <p><strong>Pius Opalakadi, founder</strong></p>
+    <p>Pius was born with severe haemophilia B in Busia. In 2022 he began filming himself learning to self-infuse. Those videos grew into Pius’ Hemophilia Chronicles, and now into Voices of Shujaa: a home for many voices, not only his.</p>
+    <a class="btn btn-outline" href="About.html">Read his story</a>
+  </div>
+</div></section>
 
-  <figure class="crowd">
-    <img src="assets/img/community-crowd.jpg" width="1280" height="854" loading="lazy" alt="A large crowd of patients, families and health workers gathered outside a conference centre" />
-    <figcaption class="container">Patients, families and clinicians meet at community events across Kenya.</figcaption>
-  </figure>
+<section class="sec tint"><div class="container">
+  <div class="sec-head"><h2>From our work</h2></div>
+  <div class="gallery">
+    <figure><img src="assets/img/camp-group.jpg" alt="A large group in matching camp shirts outside a building" loading="lazy"><figcaption>Shujaa Pride Camp</figcaption></figure>
+    <figure><img src="assets/img/psycho-education.jpg" alt="Two men shaking hands beside psycho-education banners" loading="lazy"><figcaption>Psycho-education and counselling</figcaption></figure>
+    <figure><img src="assets/img/ucesco-volunteers.jpg" alt="Four people in front of a UCESCO volunteers club banner" loading="lazy" style="object-position:50% 40%"><figcaption>With the UCESCO volunteers club</figcaption></figure>
+  </div>
+  <div class="actions"><a class="btn btn-outline" href="Impact_Advocacy.html#photos">See more photos</a></div>
+</div></section>
 
-  <section class="home-section band-deep" id="join">
-    <div class="container join-block">
-      <div>
-        <h2>Join the community</h2>
-        <p>Sign up for training, updates and support from other families. It is free.</p>
-        <div class="hero-actions">
-          <a class="btn" href="Join.html">Join the movement</a>
-          <a class="btn btn-outline" href="https://wa.me/message/43BNLBKQJHZPJ1">Message on WhatsApp</a>
-        </div>
-      </div>
-      <ul class="contact-list">
-        <li><span>Email</span><a href="mailto:piusopalakadi024@gmail.com">piusopalakadi024@gmail.com</a></li>
-        <li><span>Call or WhatsApp</span><a href="tel:+254796687926">+254 796 687 926</a></li>
-        <li><span>Partnerships and speaking</span><a href="Partnership.html">Work with us</a></li>
-      </ul>
-    </div>
-  </section>
-
+<section class="sec"><div class="container">
+  <div class="sec-head"><h2>Add your voice</h2><p>Joining is free. You will hear about training, meetings and support from others like you.</p></div>
+  <div class="actions" style="margin-top:0"><a class="btn" href="Join.html">Join the community</a><a class="btn btn-outline" href="https://wa.me/message/43BNLBKQJHZPJ1">Message us on WhatsApp</a></div>
+</div></section>
 </main>
-
 <footer class="site-footer">
-  <div class="shuka" aria-hidden="true"></div>
   <div class="container">
     <div class="footer-grid">
       <div class="footer-col">
-        <h4>Pius’ Hemophilia Chronicles</h4>
-        <p>Stories, teaching and peer support for people with hemophilia and other bleeding disorders, and the families who care for them.</p>
+        <h4>Voices of Shujaa</h4>
+        <p>Peer counselling, advocacy and training for people with haemophilia, sickle cell disease and other blood disorders in Kenya. Formerly Pius’ Hemophilia Chronicles.</p>
         <div class="social">
-          <a href="https://youtube.com/@howtohemoshujaa?si=JUFe63hnRi-caVqZ">YouTube</a>
+          <a href="https://www.youtube.com/@voicesofshujaa">Voices of Shujaa on YouTube</a>
+          <a href="https://www.youtube.com/@howtohemoshujaa">How to HemoShujaa on YouTube</a>
           <a href="https://www.instagram.com/hemoshujaa?igsh=MXJiem5xeWZoandvNA==">Instagram</a>
           <a href="https://www.facebook.com/share/1CcF64c83S/">Facebook</a>
           <a href="https://x.com/PiusAsimuge?t=WxspgUe8E_n7e6jBggN6xg&amp;s=09">X</a>
@@ -148,22 +115,23 @@
       </div>
       <div class="footer-col">
         <h4>Explore</h4>
-        <a href="About.html">About Pius</a>
-        <a href="Program.html">Programs</a>
+        <a href="Peer_network.html">Talk to a peer</a>
+        <a href="Program.html">Programmes</a>
         <a href="Resources.html">Resources</a>
-        <a href="Partnership.html">Partnerships</a>
-        <a href="Stories-Contact.html">Stories and contact</a>
+        <a href="Partnership.html">Partners</a>
+        <a href="Fund.html">Fund our work</a>
       </div>
       <div class="footer-col">
         <h4>Contact</h4>
         <a href="mailto:piusopalakadi024@gmail.com">piusopalakadi024@gmail.com</a>
         <a href="tel:+254796687926">+254 796 687 926</a>
-        <a href="Join.html">Join the movement</a>
+        <a href="Stories-Contact.html">Stories and contact</a>
       </div>
     </div>
-    <div class="footer-bottom">© <span id="year">2026</span> Pius’ Hemophilia Chronicles. All rights reserved.</div>
+    <div class="footer-bottom">© <span id="year">2026</span> Voices of Shujaa. This site shares lived experience and general information. It does not replace advice from your treatment centre.</div>
   </div>
 </footer>
+<nav class="thumb-bar" aria-label="Quick links"><a href="Peer_network.html">Support</a><a href="Resources.html">Learn</a><a href="Join.html">Join</a><a href="Fund.html">Fund</a></nav>
 <script src="assets/site.js" defer></script>
 </body>
 </html>
