@@ -27,24 +27,109 @@
 
   // Search: every page with the everyday words people use for it
   var pages = [
-    ['What is haemophilia?', "What's_haemo.html", 'Types, symptoms, diagnosis and treatment', 'hemophilia bleeding factor viii ix diagnosis newly diagnosed inherited symptoms'],
-    ['Patient handbook', 'Patient-handbook.html', 'Infusion, emergencies, school and work', 'pdf download infuse infusion home emergency joint bleed'],
-    ['Psycho-education guide', 'Download-guide.html', 'Free PDF to download and share', 'pdf download mental counselling'],
-    ['Mental health and coping', 'Mental_health&coping.html', 'Anxiety, depression, pain and resilience', 'stress sad depression counselling suicide help pain'],
-    ['Family dynamics', 'Family_dynamics.html', 'For parents, partners and siblings', 'mother father child caregiver marriage sibling parent'],
-    ['Self-advocacy skills', 'Self_advocacy_skills.html', 'Scripts for school, work and hospital', 'rights school work letter exam insurance sha nhif script'],
-    ['Stigma and misconceptions', 'Stigma&misconceptions.html', 'Common myths and the facts', 'curse witchcraft myth girls women'],
-    ['Psycho-education hub', 'Pyscho_education.html', 'All topics in one place', 'learn topics education'],
-    ['Peer support', 'Peer_network.html', 'Talk to someone who lives with it', 'counselling counseling whatsapp group mentor talk help'],
-    ['Programmes', 'Program.html', 'Peer counselling, advocacy, iECHO and stories', 'echo iecho training health worker clinician advocacy'],
-    ['Fund our work', 'Fund.html', 'Grants, sponsorship and in-kind support', 'donate donation grant grants money sponsor funder give'],
-    ['Partners', 'Partnership.html', 'Organisations we work with', 'ngo hospital company corporate ministry'],
-    ['Impact and photos', 'Impact_Advocacy.html', 'What we have done, in numbers and pictures', 'results gallery pictures report achievements'],
-    ['About Pius and Voices of Shujaa', 'About.html', 'Who we are and how it started', 'founder story history opalakadi'],
-    ['Stories and contact', 'Stories-Contact.html', 'Call, email or book a talk', 'phone email speaker book youtube video'],
-    ['Resources', 'Resources.html', 'Guides, toolkits and videos', 'video playlist toolkit'],
-    ['Join the community', 'Join.html', 'Free to join on WhatsApp', 'member sign up register']
-  ];
+    [
+        "What is haemophilia?",
+        "What's_haemo.html",
+        "Types, symptoms, diagnosis and treatment",
+        "hemophilia bleeding factor viii ix newly diagnosed inherited"
+    ],
+    [
+        "Patient handbook",
+        "Learn.html#handbook",
+        "Free PDF: infusion, emergencies, school and work",
+        "download infuse infusion home joint bleed"
+    ],
+    [
+        "Psycho-education guide",
+        "Learn.html#guide",
+        "Free PDF to download and share",
+        "download mental counselling"
+    ],
+    [
+        "Mental health and coping",
+        "Mental_health&coping.html",
+        "Worry, low mood, pain and resilience",
+        "anxiety depression stress sad counselling suicide help"
+    ],
+    [
+        "Family life",
+        "Family_dynamics.html",
+        "For parents, partners and siblings",
+        "mother father child caregiver marriage"
+    ],
+    [
+        "Speaking up for your care",
+        "Self_advocacy_skills.html",
+        "Words to use at school, work and hospital",
+        "rights letter exam insurance sha nhif script advocacy"
+    ],
+    [
+        "Stigma and myths",
+        "Stigma&misconceptions.html",
+        "Common myths and the facts",
+        "curse witchcraft girls women"
+    ],
+    [
+        "All guides",
+        "Learn.html",
+        "Everything to read, download and watch",
+        "resources education topics"
+    ],
+    [
+        "Talk to a peer",
+        "Support.html",
+        "One to one, WhatsApp group or in person",
+        "peer support counselling counseling mentor help"
+    ],
+    [
+        "Join the community",
+        "Support.html#join",
+        "Free to join on WhatsApp",
+        "member sign up register"
+    ],
+    [
+        "Contact us",
+        "Support.html#contact",
+        "Call, email or book a talk",
+        "phone email speaker"
+    ],
+    [
+        "Stories",
+        "Stories.html",
+        "Watch people tell their own stories",
+        "video youtube knee surgery sickle cell"
+    ],
+    [
+        "Programmes",
+        "Program.html",
+        "Peer counselling, advocacy, iECHO and stories",
+        "echo iecho training health worker clinician"
+    ],
+    [
+        "Fund our work",
+        "Fund.html",
+        "Grants, sponsorship and in-kind support",
+        "donate donation grants money sponsor funder give partner"
+    ],
+    [
+        "Impact and photos",
+        "Impact_Advocacy.html",
+        "What we have done, in numbers and pictures",
+        "results gallery report"
+    ],
+    [
+        "About Pius and Voices of Shujaa",
+        "About.html",
+        "Who we are and how it started",
+        "founder story history opalakadi"
+    ],
+    [
+        "Kiswahili",
+        "Kiswahili.html",
+        "Taarifa muhimu kwa Kiswahili",
+        "swahili msaada damu hemofilia"
+    ]
+];
   var box = $('#search'), input = $('#search-input'), out = $('#search-results');
   function show() {
     var words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
@@ -97,6 +182,84 @@
     $('#fund-done').hidden = false; $('#fund-done').focus();
     window.location.href = url;
   });
+
+  // Join form: opens WhatsApp with the message written; nothing is stored here
+  var join = $('#join-form');
+  if (join) join.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var v = function (n) { return join.elements[n].value.trim(); };
+    var url = 'https://wa.me/254796687926?text=' + encodeURIComponent(['Hi Pius, I would like to join Voices of Shujaa.', 'Name: ' + v('name'), 'Phone: ' + v('phone'), 'I am: ' + v('role'), 'County: ' + v('county')].join('\n'));
+    $('#join-link').href = url;
+    $('#join-done').hidden = false; $('#join-done').focus();
+    window.location.href = url;
+  });
+
+  // Videos play on the page, and load nothing from YouTube until someone presses play
+  var player = $('#player'), frame = $('#player-frame');
+  if (player && player.showModal) {
+    $$('[data-video]').forEach(function (l) {
+      l.addEventListener('click', function (e) {
+        if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+        e.preventDefault();
+        var f = document.createElement('iframe');
+        f.src = 'https://www.youtube-nocookie.com/embed/' + l.dataset.video + '?autoplay=1&rel=0';
+        f.title = l.textContent.trim(); f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.referrerPolicy = 'strict-origin-when-cross-origin';
+        frame.textContent = ''; frame.appendChild(f); player.showModal();
+      });
+    });
+    player.addEventListener('close', function () { frame.textContent = ''; });
+    $('#player-close').addEventListener('click', function () { player.close(); });
+  }
+
+  // Share: the phone's own share sheet, or WhatsApp where there isn't one
+  $$('.share-btn').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var link = $('link[rel="canonical"]').href;
+      if (navigator.share) navigator.share({ title: document.title, url: link }).catch(function () {});
+      else window.open('https://wa.me/?text=' + encodeURIComponent(document.title + ' ' + link), '_blank', 'noopener');
+    });
+  });
+
+  // Learn page filter
+  var chips = $$('.chips button');
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      chips.forEach(function (x) { x.setAttribute('aria-pressed', String(x === c)); });
+      $$('#guides li').forEach(function (li) { li.hidden = !!c.dataset.filter && li.dataset.for.split(' ').indexOf(c.dataset.filter) < 0; });
+    });
+  });
+
+  // Guides: larger text (remembered) and read aloud
+  var big = $('#bigger');
+  function size(on) { document.documentElement.classList.toggle('big-text', on); if (big) big.setAttribute('aria-pressed', String(on)); }
+  var saved = false; try { saved = localStorage.getItem('big-text') === '1'; } catch (e) {}
+  size(saved);
+  if (big) big.addEventListener('click', function () {
+    var on = !document.documentElement.classList.contains('big-text'); size(on);
+    try { localStorage.setItem('big-text', on ? '1' : '0'); } catch (e) {}
+  });
+  var listen = $('#listen');
+  if (listen && 'speechSynthesis' in window) {
+    var talking = false, run = 0;
+    var stop = function () { run++; talking = false; speechSynthesis.cancel(); listen.textContent = 'Listen to this page'; };
+    listen.hidden = false;
+    listen.addEventListener('click', function () {
+      if (talking) return stop();
+      // One short piece at a time: some phones cut off long speech
+      var parts = $$('main h1, main p, main ~ section h2, main ~ section h3, main ~ section h4, main ~ section p, main ~ section li, main ~ section tr').map(function (el) { return el.innerText.replace(/\s+/g, ' ').trim(); }).filter(Boolean);
+      var mine = ++run; talking = true; listen.textContent = 'Stop listening';
+      (function next(i) {
+        if (mine !== run) return;
+        if (i >= parts.length) return stop();
+        var u = new SpeechSynthesisUtterance(parts[i]); u.lang = 'en-GB';
+        u.onend = function () { next(i + 1); }; u.onerror = function () { if (mine === run) stop(); };
+        speechSynthesis.speak(u);
+      })(0);
+    });
+    window.addEventListener('pagehide', function () { speechSynthesis.cancel(); });
+  }
+
+  if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(function () {});
 
   var y = $('#year');
   if (y) y.textContent = new Date().getFullYear();

@@ -347,3 +347,31 @@ body .form-section { background: var(--gauze); border-radius: 0; margin-block: 0
 body .script-box, body .script, body [class*="script"] { font-family: var(--body); }
 body .stat-label { text-transform: none; letter-spacing: 0; }
 body .stats-grid { grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 1.5rem; }
+
+/* Videos, guide tools, filters */
+.videos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+.video { text-decoration: none; color: var(--deep); font-size: 1.15rem; line-height: 1.35; }
+.video:hover strong { text-decoration: underline; }
+.thumb { position: relative; display: block; margin-bottom: 0.75rem; }
+.thumb img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 16px; }
+.thumb::after { content: ""; position: absolute; left: 1rem; bottom: 1rem; width: 3.2rem; height: 3.2rem; border-radius: 50% 50% 50% 0; background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M9 7l9 5-9 5z'/%3E%3C/svg%3E") center / 70% no-repeat; }
+.player { width: min(60rem, calc(100% - 1.5rem)); padding: 1rem; border: 0; border-radius: 20px; background: var(--deep); }
+.player::backdrop { background: rgba(2, 26, 26, 0.8); }
+.player iframe { display: block; width: 100%; aspect-ratio: 16 / 9; max-height: 75vh; border: 0; margin-top: 0.75rem; border-radius: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.5rem; }
+.chips button, .guide-tools button { font: inherit; font-size: 1rem; font-weight: 700; min-height: 2.75rem; padding: 0.4rem 1.1rem; color: var(--deep); background: var(--gauze); border: 0; border-radius: 999px; cursor: pointer; }
+.chips button:hover, .guide-tools button:hover { background: #d3e6da; }
+.chips button[aria-pressed="true"], .guide-tools button[aria-pressed="true"] { background: var(--green); color: #fff; }
+.guide-tools .container { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; }
+.guide-tools a { font-weight: 700; margin-right: 0.75rem; }
+.big-text body { font-size: 1.4rem; }
+footer .btn-outline { color: #fff; border-color: #fff; }
+#join, #contact, #handbook, #guide, #enquire, #partners { scroll-margin-top: 6rem; }
+[hidden] { display: none !important; }
+@media (max-width: 52rem) { .videos { grid-template-columns: minmax(0, 1fr); } }
+.hero .container > div:has(> .btn) { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+@media (max-width: 40rem) {
+  body .about-grid { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; margin: 1.5rem 0; }
+  table.table { font-size: 0.95rem; }
+  table.table th, table.table td { padding: 0.6rem 0.5rem; hyphens: auto; overflow-wrap: anywhere; min-width: 4.5rem; }
+}
