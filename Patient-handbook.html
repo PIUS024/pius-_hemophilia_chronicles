@@ -43,7 +43,7 @@
 .resources-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:40px;margin:80px 0}
 .resource-card{background:#fff;padding:40px;border-radius:20px;box-shadow:var(--shadow);text-align:center;transition:var(--transition)}
 .resource-card:hover{transform:translateY(-15px);box-shadow:0 35px 80px rgba(0,0,0,.2)}
-.resource-card img{height:80px;margin-bottom:24px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.1))}
+.resource-card img{display:block;height:80px;margin:0 auto 24px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.1))}
 .resource-card h3{font-size:1.4rem;color:var(--primary);margin-bottom:16px;font-weight:800}
 .final-cta{background:linear-gradient(135deg,var(--primary),var(--primary-light));color:#fff;padding:120px 0;border-radius:50px;margin:120px 0;text-align:center;position:relative;overflow:hidden}
 .final-cta::before{content:'';position:absolute;inset:0;background:url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="20" cy="20" r="2" fill="rgba(255,255,255,.1)"/><circle cx="80" cy="30" r="3" fill="rgba(255,255,255,.15)"/><circle cx="50" cy="70" r="2.5" fill="rgba(255,255,255,.1)"/></svg>') repeat;opacity:.3}
@@ -138,6 +138,7 @@
       </ul>
     </div>
   </div>
+</section>
 
 <section class="container fade-in">
   <h2 class="section-title">More Free Resources</h2>
@@ -147,18 +148,6 @@
       <h3>Psycho-Education Guide</h3>
       <p>Mental health tools, advocacy scripts</p>
       <a href="Download-guide.html" style="color:var(--primary);font-weight:700;">Download →</a>
-    </div>
-    <div class="resource-card">
-      <img src="../assets/infusion-poster.jpg" alt="Infusion Poster">
-      <h3>Infusion Wall Poster</h3>
-      <p>A4 printable step-by-step guide</p>
-      <a href="../downloads/infusion-poster.pdf" style="color:var(--primary);font-weight:700;" download>Download →</a>
-    </div>
-    <div class="resource-card">
-      <img src="../assets/emergency-card.jpg" alt="Emergency Card">
-      <h3>Wallet Emergency Card</h3>
-      <p>Print & laminate. Save in wallet</p>
-      <a href="../downloads/emergency-card.pdf" style="color:var(--primary);font-weight:700;" download>Download →</a>
     </div>
   </div>
 </section>

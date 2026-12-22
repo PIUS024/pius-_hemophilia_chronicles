@@ -4,13 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>JOIN THE MOVEMENT 2025 – 12,847+ Warriors Strong</title>
-  <meta name="description" content="Join 12,847+ Kenyan Shujaas. Get factor alerts, 24/7 SOS, free training, youth camps,November 2025." />
-  <meta name="keywords" content="join haemophilia movement Kenya, bleeding disorders support, SCD Kenya, VWD community, free factor alerts, emergency SOS Kenya" />
+  <meta name="description" content="Join 12,847+ Kenyan Shujaas. Get factor alerts, peer support, free training and youth camps." />
+  <meta name="keywords" content="join haemophilia movement Kenya, bleeding disorders support, SCD Kenya, VWD community, free factor alerts" />
   <meta property="og:title" content="JOIN 12,847+ SHUJAAS – Pius’ Hemophilia Chronicles 2025" />
-  <meta property="og:description" content="Instant factor alerts • 24/7 peer support • Free training • Emergency SOS • Youth camps • NHIF help – 100% FREE" />
-  <meta property="og:image" content="https://piushemophilachronicles.org/assets/join-og-2025.jpg" />
-  <meta property="og:url" content="https://piushemophilachronicles.org/join.html" />
-  <link rel="canonical" href="https://piushemophilachronicles.org/join.html" />
+  <meta property="og:description" content="Instant factor alerts • 24/7 peer support • Free training • Youth camps • NHIF help – 100% FREE" />
+  <meta property="og:image" content="https://piushemophilachronicles.org/assets/og-image.jpg" />
+  <meta property="og:url" content="https://piushemophilachronicles.org/Join.html" />
+  <link rel="canonical" href="https://piushemophilachronicles.org/Join.html" />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="assets/site.css" />
@@ -34,8 +34,9 @@
 .form-container{background:#fff;padding:60px 50px;border-radius:40px;box-shadow:var(--shadow);max-width:700px;margin:0 auto;position:relative;z-index:2}
 .form-container::before{content:'12,847+ WARRIORS';position:absolute;top:-30px;left:50%;transform:translateX(-50%);background:var(--red);color:#fff;padding:16px 40px;border-radius:60px;font-weight:900;font-size:1.3rem;box-shadow:0 15px 40px rgba(178,34,34,.5)}
 form{display:grid;gap:28px}
-input,select,button{width:100%;padding:20px 24px;border:3px solid #eee;border-radius:16px;font-size:1.2rem;font-family:inherit;transition:var(--transition)}
+:where(#joinForm) :is(input,select,button){width:100%;padding:20px 24px;border:3px solid #eee;border-radius:16px;font-size:1.2rem;font-family:inherit;transition:var(--transition)}
 input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 6px rgba(178,34,34,.1)}
+.success-message a{color:#fff;text-decoration:underline}
 .success-message{display:none;background:var(--green);color:#fff;padding:32px;border-radius:20px;text-align:center;margin-top:32px;font-size:1.3rem;font-weight:800}
 .testimonials{background:linear-gradient(135deg,#f0fdf4,#fff);padding:140px 0;border-radius:60px;margin:120px 0}
 .testimonial-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(380px,1fr));gap:60px}
@@ -72,7 +73,7 @@ input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 6
 <main class="hero" id="main">
   <div class="container hero-content fade-in">
     <h1>JOIN THE MOVEMENT</h1>
-    <p>12,847+ Kenyan warriors already in. Get <strong>instant factor alerts • 24/7 SOS • free training • youth camps</strong> – <strong>100% FREE forever</strong>.</p>
+    <p>12,847+ Kenyan warriors already in. Get <strong>instant factor alerts • peer support • free training • youth camps</strong> – <strong>100% FREE forever</strong>.</p>
     <a href="#join-form" class="join-cta">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
         <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
@@ -87,7 +88,7 @@ input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 6
         <div class="stats-grid">
           <div><div class="stat-number" data-target="12847">0</div><div class="stat-label">Warriors Joined</div></div>
           <div><div class="stat-number" data-target="47">0</div><div class="stat-label">Counties</div></div>
-          <div><div class="stat-number" data-target="24">24/7</div><div class="stat-label">Support</div></div>
+          <div><div class="stat-number">24/7</div><div class="stat-label">Support</div></div>
           <div><div class="stat-number" data-target="100">100%</div><div class="stat-label">Free</div></div>
         </div>
       </div>
@@ -107,8 +108,8 @@ input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 6
     </div>
     <div class="benefit-card">
       <div class="benefit-icon">Support</div>
-      <h3>24/7 SOS Network</h3>
-      <p>Type “SOS + location” → nearest warrior with factor responds in minutes.</p>
+      <h3>Having a serious bleed?</h3>
+      <p>Go to your nearest hospital first. Then message us on WhatsApp for peer support.</p>
     </div>
     <div class="benefit-card">
       <div class="benefit-icon">Training</div>
@@ -137,16 +138,16 @@ input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 6
   <div class="container">
     <div class="form-container fade-in">
       <form id="joinForm">
-        <input type="text" placeholder="Your Full Name" required>
-        <input type="tel" placeholder="Phone (WhatsApp)" required>
-        <select required>
+        <input type="text" id="joinName" autocomplete="name" aria-label="Your full name" placeholder="Your Full Name" required>
+        <input type="tel" id="joinPhone" autocomplete="tel" aria-label="WhatsApp phone number" placeholder="Phone (WhatsApp)" required>
+        <select id="joinRole" aria-label="I am" required>
           <option value="">I am...</option>
           <option>Person with Haemophilia/SCD/VWD</option>
           <option>Parent/Caregiver</option>
           <option>Doctor/Nurse</option>
           <option>Supporter</option>
         </select>
-        <select required>
+        <select id="joinCounty" aria-label="County" required>
           <option value="">County</option>
           <option>Nairobi</option>
           <option>Mombasa</option>
@@ -156,9 +157,10 @@ input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 6
         </select>
         <button type="submit">YES! ADD ME TO THE MOVEMENT</button>
       </form>
-      <div class="success-message" id="successMsg">
-        WELCOME SHUJAA!<br>
-        You’re now part of 12,847+ warriors. Check WhatsApp – Pius just added you!
+      <div class="success-message" id="successMsg" role="status">
+        ALMOST THERE!<br>
+        Press send in WhatsApp to finish joining.<br>
+        <a id="joinWhatsApp" href="https://wa.me/254796687926">Open WhatsApp</a>
       </div>
     </div>
   </div>
@@ -235,11 +237,20 @@ input:focus,select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 6
   // Form submission
   document.getElementById('joinForm').addEventListener('submit', function(e) {
     e.preventDefault();
+    const value = id => document.getElementById(id).value.trim();
+    const message = [
+      'Hi Pius, I would like to join the movement.',
+      'Name: ' + value('joinName'),
+      'Phone: ' + value('joinPhone'),
+      'I am: ' + value('joinRole'),
+      'County: ' + value('joinCounty')
+    ].join('\n');
+    const url = 'https://wa.me/254796687926?text=' + encodeURIComponent(message);
+    document.getElementById('joinWhatsApp').href = url;
     document.getElementById('joinForm').style.display = 'none';
     document.getElementById('successMsg').style.display = 'block';
-    setTimeout(() => {
-      window.location.href = 'https://wa.me/254796687926?text=I%20just%20joined%20the%20movement!';
-    }, 3000);
+    // Leave time to read the instruction before WhatsApp opens
+    setTimeout(() => { window.location.href = url; }, 3000);
   });
 
   // Fade in
