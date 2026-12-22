@@ -27,6 +27,7 @@
 
   // Search: every page with the everyday words people use for it
   var pages = [
+    ["2026 partner review", "Review_2026.html", "Cohorts, case conferences and priorities", "annual report review partner funder cohort iecho echo navigation team results"],
     ["Ask for a peer session", "Session.html", "Free and private, by phone or WhatsApp", "peer counselling counsellor talk book appointment help support"],
     [
         "What is haemophilia?",

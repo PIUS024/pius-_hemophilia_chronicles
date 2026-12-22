@@ -406,3 +406,19 @@ footer .btn-outline { color: #fff; border-color: #fff; }
 .desk-report { margin-top: 3rem; max-width: 32rem; }
 .desk-report dl div { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); padding: 0.6rem 0; }
 .desk-report dd { margin: 0; font-weight: 700; }
+
+/* Review */
+.year-facts { margin: 0; }
+.year-facts div { display: flex; flex-direction: row-reverse; justify-content: flex-end; align-items: center; gap: 1.25rem; padding: 0.9rem 0; border-bottom: 1px solid var(--line); }
+.year-facts dd { margin: 0; min-width: 3.5rem; color: var(--red-deep, #a3141d); font: 700 3rem/1 "Bricolage Grotesque", sans-serif; }
+.year-facts dt { font-size: 1.1rem; }
+.review-slide { max-width: 46rem; margin: 3rem 0 0; }
+.review-slide img { display: block; width: 100%; height: auto; border-radius: 12px; }
+.review-slide figcaption { margin-top: 0.6rem; color: var(--text-soft); }
+.steps.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.people { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem 1.5rem; }
+.people img { display: block; width: 96px; height: 96px; margin-bottom: 0.75rem; border-radius: 50%; object-fit: cover; }
+.people strong, .people span { display: block; }
+.people span { color: var(--text-soft); }
+@media (max-width: 900px) { .steps.five, .people { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 480px) { .steps.five { grid-template-columns: 1fr; } }
