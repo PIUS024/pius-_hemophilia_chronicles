@@ -29,6 +29,8 @@
   var pages = [
     ["2026 partner review", "Review_2026.html", "Cohorts, case conferences and priorities", "annual report review partner funder cohort iecho echo navigation team results"],
     ["Find your next brave step", "Brave_step.html", "Clarity, what matters and one small step", "courage clarity alignment values purpose hope motivation goal fear confidence"],
+    ["Make an emergency card", "Tools.html#card", "For your wallet, school bag or car", "wallet emergency card hospital treat first allergy print"],
+    ["Write a letter to a school or employer", "Tools.html#letters", "Ready to print or share", "letter template script school work employer exam kcse knec toolkit"],
     ["Ask for a peer session", "Session.html", "Free and private, by phone or WhatsApp", "peer counselling counsellor talk book appointment help support"],
     [
         "What is haemophilia?",
@@ -234,6 +236,11 @@
 
   // Guides: larger text (remembered) and read aloud
   var big = $('#bigger');
+  var foot = $('.site-footer .share-btn');
+  if (!big && foot) { // guides have their own button; other pages get one in the footer
+    big = document.createElement('button'); big.type = 'button'; big.className = 'btn btn-outline'; big.id = 'bigger'; big.textContent = 'Larger text';
+    foot.after(' ', big);
+  }
   function size(on) { document.documentElement.classList.toggle('big-text', on); if (big) big.setAttribute('aria-pressed', String(on)); }
   var saved = false; try { saved = localStorage.getItem('big-text') === '1'; } catch (e) {}
   size(saved);

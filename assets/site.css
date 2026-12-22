@@ -428,3 +428,36 @@ footer .btn-outline { color: #fff; border-color: #fff; }
 .step-bubble { position: relative; margin: 0 0 3.5rem; padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: 28px; background: var(--red-deep); color: #fff; }
 .step-bubble::after { content: ""; position: absolute; left: 2.5rem; top: calc(100% - 1px); border: solid transparent; border-width: 0 2.8rem 2.2rem 0; border-top: 2.2rem solid var(--red-deep); border-bottom: 0; }
 .step-bubble p { margin: 0; font: 700 clamp(1.4rem, 3.4vw, 2rem)/1.3 var(--display); overflow-wrap: anywhere; }
+
+/* Tools */
+#card, #letters { scroll-margin-top: 5rem; }
+.em-card { padding: 1.5rem; border: 3px solid var(--red); border-radius: 20px; background: #fff; color: var(--text); }
+.em-card p { margin: 0 0 0.6rem; }
+.em-card .em-top { margin: -1.5rem -1.5rem 1rem; padding: 0.7rem 1.5rem; border-radius: 16px 16px 0 0; background: var(--red); color: #fff; font-weight: 700; }
+.em-name { font: 700 1.7rem/1.15 var(--display); overflow-wrap: anywhere; }
+.em-cond { font-weight: 700; color: var(--red-deep); }
+.em-card dl { margin: 1rem 0 0; }
+.em-card dl div { padding: 0.45rem 0; border-top: 1px solid var(--line); }
+.em-card dt { font-size: 1rem; color: var(--text-soft); }
+.em-card dd { margin: 0; font-weight: 700; overflow-wrap: anywhere; }
+#l-text { width: 100%; line-height: 1.5; resize: vertical; }
+.card-note { margin-top: 1rem; font-size: 1rem; color: var(--text-soft); }
+#card-form label, #letter-form label { display: block; margin: 1.25rem 0 0.35rem; font-weight: 700; }
+#card-form .field, #letter-form .field { margin: 0; }
+#card-form .actions { margin-top: 1.75rem; }
+#print-letter { display: none; }
+@media print {
+  .print-card body > *:not(#card), .print-letter body > *:not(#print-letter) { display: none !important; }
+  .print-card #card { padding: 0; }
+  .print-card #card .two { display: block; }
+  .print-card #card .two > div:first-child, .print-card #card .card-note { display: none; }
+  .print-card .em-card { width: 9cm; padding: 0.35cm; border: 1px solid #000; border-radius: 0.3cm; font-size: 8.5pt; line-height: 1.3; }
+  .print-card .em-card .em-top { margin: 0 0 0.15cm; padding: 0; background: none; color: #000; }
+  .print-card .em-card p { margin-bottom: 0.12cm; }
+  .print-card .em-name { font-size: 14pt; }
+  .print-card .em-card dl { margin-top: 0.1cm; }
+  .print-card .em-card dl div { padding: 0.06cm 0; }
+  .print-card .em-card dt { display: inline; font-size: 8pt; }
+  .print-card .em-card dd { display: inline; margin-left: 0.15cm; }
+  .print-letter #print-letter { display: block; margin: 0; background: none; color: #000; font: 12pt/1.5 var(--body); white-space: pre-wrap; }
+}

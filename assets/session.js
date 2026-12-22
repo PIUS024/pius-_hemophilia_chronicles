@@ -3,6 +3,7 @@
   var form = document.getElementById('session-form');
   if (!form) return;
   var $ = function (s) { return form.querySelector(s); };
+  if (window.SHUJAA && SHUJAA.url) document.querySelectorAll('[data-stored]').forEach(function (e) { e.hidden = false; });
   var steps = Array.prototype.filter.call(form.children, function (n) { return n.tagName === 'FIELDSET'; });
   var at = 0, back = $('#back'), next = $('#next'), note = $('#step-note'), error = $('#form-error');
   var cfg = window.SHUJAA || {}, live = !!(cfg.url && cfg.key);
