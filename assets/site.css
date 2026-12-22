@@ -375,3 +375,34 @@ footer .btn-outline { color: #fff; border-color: #fff; }
   table.table { font-size: 0.95rem; }
   table.table th, table.table td { padding: 0.6rem 0.5rem; hyphens: auto; overflow-wrap: anywhere; min-width: 4.5rem; }
 }
+
+/* Peer sessions */
+.form fieldset { border: 0; padding: 0; margin: 0 0 1.25rem; min-width: 0; }
+.form legend { font-family: var(--display); font-size: 1.6rem; font-weight: 700; color: var(--deep); margin-bottom: 1rem; padding: 0; outline: none; }
+.form .inner legend { font: 700 1em var(--body); margin-bottom: 0.4rem; }
+.form small { display: block; font-weight: 400; color: var(--text-soft); margin-top: 0.25rem; }
+.form label.check, .req label.check { display: flex; gap: 0.75rem; align-items: flex-start; font-weight: 400; margin: 0 0 0.6rem; min-height: 2.75rem; padding: 0.4rem 0; }
+.check input { flex: none; width: 1.4rem; height: 1.4rem; margin: 0.15rem 0 0; accent-color: var(--green); }
+.trap { position: absolute; left: -999rem; }
+.warn { padding: 0.75rem 1rem; border-radius: 12px; background: #fdeceb; color: var(--red-deep); font-weight: 700; }
+#session-done { outline: none; }
+.desk-head { border-bottom: 1px solid var(--line); padding: 0.75rem 0; }
+.desk-head .container { display: flex; justify-content: space-between; align-items: center; }
+.desk-main { padding-block: 2rem 4rem; }
+.desk-main #sign-in { max-width: 26rem; }
+#requests { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); gap: 1.25rem; align-items: start; }
+.req { border: 1px solid var(--line); border-radius: 20px; padding: 1.25rem; }
+.req p { margin: 0 0 0.6rem; }
+.req-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 0.5rem; }
+.req-top h3 { margin: 0; overflow-wrap: anywhere; }
+.req label, .desk-report label { display: block; font-weight: 700; margin-bottom: 0.9rem; }
+.req .warn { font-size: 1rem; }
+.tag { padding: 0.15rem 0.8rem; border-radius: 999px; background: var(--gauze); font-weight: 700; font-size: 1rem; }
+.tag-new { background: var(--red); color: #fff; }
+.tag-scheduled { background: var(--green); color: #fff; }
+.req details { border-top: 1px solid var(--line); padding: 0.75rem 0; margin-top: 0.75rem; }
+.req summary { font-weight: 700; cursor: pointer; min-height: 2rem; }
+.quiet { font: inherit; font-size: 1rem; color: var(--red-deep); background: none; border: 0; padding: 0.6rem 0; text-decoration: underline; cursor: pointer; }
+.desk-report { margin-top: 3rem; max-width: 32rem; }
+.desk-report dl div { display: flex; justify-content: space-between; border-bottom: 1px solid var(--line); padding: 0.6rem 0; }
+.desk-report dd { margin: 0; font-weight: 700; }

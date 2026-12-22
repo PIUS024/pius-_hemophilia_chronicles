@@ -27,6 +27,7 @@
 
   // Search: every page with the everyday words people use for it
   var pages = [
+    ["Ask for a peer session", "Session.html", "Free and private, by phone or WhatsApp", "peer counselling counsellor talk book appointment help support"],
     [
         "What is haemophilia?",
         "What's_haemo.html",

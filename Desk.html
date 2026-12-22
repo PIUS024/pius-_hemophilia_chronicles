@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Counsellor desk | Voices of Shujaa</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="referrer" content="no-referrer">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="desk-page">
+<header class="desk-head"><div class="container"><a href="index.html" class="logo"><img src="assets/favicon.svg" alt="" width="36" height="40"><span>Counsellor desk</span></a><button class="search-btn" type="button" id="sign-out" hidden>Sign out</button></div></header>
+<main class="container desk-main" id="main">
+  <h1>Peer sessions</h1>
+  <p id="who"></p>
+  <p id="desk-status" role="status"></p>
+  <form class="form" id="sign-in" hidden>
+    <label>Email<input class="field" name="email" type="email" autocomplete="username" required></label>
+    <label>Password<input class="field" name="password" type="password" autocomplete="current-password" required></label>
+    <button class="btn" type="submit">Sign in</button>
+  </form>
+  <div id="desk" hidden>
+    <div class="chips" role="group" aria-label="Show requests"><button type="button" data-show="open">Open</button><button type="button" data-show="mine">Mine</button><button type="button" data-show="closed">Closed</button><button type="button" id="reload">Refresh</button></div>
+    <div id="requests"></div>
+    <section class="desk-report"><h2>Monthly report</h2><label>Month<input class="field" type="month" id="month"></label><dl id="report"></dl><button class="btn btn-outline" type="button" id="copy">Copy for a funder</button><p class="form-note">Totals only. No names or phone numbers.</p></section>
+  </div>
+  <noscript><p>This page needs JavaScript.</p></noscript>
+</main>
+<script src="assets/config.js"></script>
+<script src="assets/desk.js"></script>
+</body>
+</html>
