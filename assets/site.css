@@ -422,3 +422,9 @@ footer .btn-outline { color: #fff; border-color: #fff; }
 .people span { color: var(--text-soft); }
 @media (max-width: 900px) { .steps.five, .people { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 480px) { .steps.five { grid-template-columns: 1fr; } }
+
+/* Brave step */
+#step-done:focus, #step-unsafe:focus { outline: none; box-shadow: none; }
+.step-bubble { position: relative; margin: 0 0 3.5rem; padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: 28px; background: var(--red-deep); color: #fff; }
+.step-bubble::after { content: ""; position: absolute; left: 2.5rem; top: calc(100% - 1px); border: solid transparent; border-width: 0 2.8rem 2.2rem 0; border-top: 2.2rem solid var(--red-deep); border-bottom: 0; }
+.step-bubble p { margin: 0; font: 700 clamp(1.4rem, 3.4vw, 2rem)/1.3 var(--display); overflow-wrap: anywhere; }
