@@ -190,7 +190,7 @@
   if (join) join.addEventListener('submit', function (e) {
     e.preventDefault();
     var v = function (n) { return join.elements[n].value.trim(); };
-    var url = 'https://wa.me/254796687926?text=' + encodeURIComponent(['Hi Pius, I would like to join Voices of Shujaa.', 'Name: ' + v('name'), 'Phone: ' + v('phone'), 'I am: ' + v('role'), 'County: ' + v('county')].join('\n'));
+    var url = 'https://wa.me/254793321773?text=' + encodeURIComponent(['Hi Pius, I would like to join Voices of Shujaa.', 'Name: ' + v('name'), 'Phone: ' + v('phone'), 'I am: ' + v('role'), 'County: ' + v('county')].join('\n'));
     $('#join-link').href = url;
     $('#join-done').hidden = false; $('#join-done').focus();
     window.location.href = url;

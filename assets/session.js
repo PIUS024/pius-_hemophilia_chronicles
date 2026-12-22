@@ -45,7 +45,7 @@
   }
   function whatsapp() {
     var label = function (n) { var e = form.elements[n]; return e.options ? e.options[e.selectedIndex].text : e.value.trim(); };
-    return 'https://wa.me/254796687926?text=' + encodeURIComponent(['Hello, I would like a peer counselling session.', 'Name to use: ' + label('nickname'), 'Language: ' + label('language'), 'County: ' + label('county'), 'Best time: ' + label('time'),
+    return 'https://wa.me/254793321773?text=' + encodeURIComponent(['Hello, I would like a peer counselling session.', 'Name to use: ' + label('nickname'), 'Language: ' + label('language'), 'County: ' + label('county'), 'Best time: ' + label('time'),
       form.elements.age.value === 'under_18' ? 'I am under 18 and my parent or guardian agrees.' : ''].filter(Boolean).join('\n'));
   }
 
