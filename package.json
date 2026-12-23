@@ -1,0 +1,12 @@
+{
+  "name": "hemophilia-chronicles",
+  "version": "1.0.0",
+  "description": "Voices of Shujaa - Blood disorder peer support and advocacy in Kenya",
+  "private": true,
+  "scripts": {
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
