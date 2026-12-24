@@ -1,3 +1,6 @@
+// The site has moved: send visitors from the old GitHub address to the same page at the new one
+if (location.hostname === 'pius024.github.io' && navigator.onLine) location.replace('https://voicesofshujaa.or.ke/' + location.pathname.replace(/^\/pius-_hemophilia_chronicles\/?/, '').replace(/^index\.html$/, '') + location.search + location.hash);
+
 // Shared behaviour: menu, dropdowns, search, the "what do you need" finder, enquiry form.
 (function () {
   document.documentElement.classList.remove('no-js');
