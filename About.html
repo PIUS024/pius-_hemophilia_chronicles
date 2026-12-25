@@ -38,7 +38,7 @@
 <header class="site-header">
   <div class="container header-inner">
     <a href="index.html" class="logo" aria-label="Voices of Shujaa, home"><svg class="brand-mark" viewBox="0 0 100 114" aria-hidden="true"><path fill="#d3202a" d="M50 0a50 50 0 0 1 17 97L41 114 38 98.500A50 50 0 0 1 50 0Z"/><circle cx="50" cy="50" r="37" fill="#021a1a"/><circle cx="50" cy="40" r="12" fill="#fff"/><path fill="#fff" d="M26 72a24 19 0 0 1 48 0 37 37 0 0 1-48 0Z"/></svg><span><b>Voices</b> of<br>Shujaa</span></a>
-    <button class="search-btn" type="button" data-open>Search</button>
+    <button class="search-btn ask-btn" type="button" data-open aria-label="Ask Shujaa">Ask</button>
     <button class="hamburger" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav-main" id="site-nav" aria-label="Main">
       <a href="Support.html">Get support</a><a href="Learn.html">Learn</a><a href="Program.html">Programmes</a><a href="Stories.html">Stories</a><a href="Impact_Advocacy.html">Impact</a><a href="About.html" aria-current="page">About</a>
@@ -47,11 +47,15 @@
     </nav>
   </div>
 </header>
-<dialog class="search-box" id="search" aria-label="Search the site">
-  <div class="search-head"><label for="search-input">What are you looking for?</label><button class="search-btn" type="button" id="search-close">Close</button></div>
-  <input class="field" id="search-input" type="search" autocomplete="off" placeholder="Try school, infusion or grants">
+<dialog class="search-box" id="search" aria-labelledby="ask-title">
+  <div class="search-head"><h2 id="ask-title">Ask Shujaa</h2><button class="search-btn" type="button" id="search-close">Close</button></div>
+  <div class="ask-say"><label for="search-input">What do you need help with?</label><input class="field" id="search-input" type="search" autocomplete="off" maxlength="300" placeholder="English, Kiswahili or Sheng"></div>
+  <div id="ask-urgent" role="alert" hidden></div>
+  <p class="ask-help"><strong>In danger, or thinking of harming yourself?</strong> Call <a href="tel:1199">1199</a>, free. <strong>Serious bleed or head injury?</strong> Go to hospital now.</p>
+  <div class="chips" id="ask-chips"><button type="button" data-ask="I was just diagnosed">I was just diagnosed</button><button type="button" data-ask="I feel alone">I feel alone</button><button type="button" data-ask="Write a letter to my school">Write a letter to my school</button><button type="button" data-ask="Dawa ya hemofilia" lang="sw">Dawa ya hemofilia</button><button type="button" data-ask="I want to give a grant">I want to give a grant</button></div>
   <p id="search-status" role="status"></p>
   <ul id="search-results"></ul>
+  <p class="ask-note">Ask Shujaa finds the right page on this site. It can’t give medical advice. Your words stay on your phone.</p>
 </dialog>
 
 <main class="hero" id="main">
@@ -145,6 +149,7 @@
   </div>
 </section>
 
+<section class="ask-band"><div class="container two"><div><h2>Still looking?</h2><p>Say what you need, and Ask Shujaa will find the page.</p></div><div><form class="ask-bar" role="search" action="Learn.html"><label for="ask-end">What do you need help with?</label><div><input class="field" id="ask-end" type="search" autocomplete="off" maxlength="300" placeholder="Type it in your own words"><button class="btn">Ask Shujaa</button></div></form><div class="ask-chips"><button type="button" data-ask="Watch videos">Watch videos</button><button type="button" data-ask="Join the WhatsApp group">Join the WhatsApp group</button><button type="button" data-ask="I want to give a grant">I want to give a grant</button></div></div></div></section>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
@@ -159,9 +164,10 @@
     <div class="footer-bottom">© <span id="year">2026</span> Voices of Shujaa. This site shares lived experience and general information. It does not replace advice from your treatment centre.</div>
   </div>
 </footer>
-<nav class="thumb-bar" aria-label="Quick links"><a href="Support.html">Support</a><a href="Learn.html">Learn</a><a href="Stories.html">Stories</a><a href="Fund.html">Fund</a></nav>
+<nav class="thumb-bar" aria-label="Quick links"><a href="Support.html">Support</a><a href="Learn.html">Learn</a><button type="button" data-open aria-label="Ask Shujaa">Ask</button><a href="Stories.html">Stories</a><a href="Fund.html">Fund</a></nav>
 <dialog class="player" id="player" aria-label="Video"><button class="search-btn" type="button" id="player-close">Close video</button><div id="player-frame"></div></dialog>
 <script src="assets/site.js" defer></script>
+<script src="assets/ask.js" defer></script>
 
 <script>
   const fadeElems = document.querySelectorAll('.fade-in');
