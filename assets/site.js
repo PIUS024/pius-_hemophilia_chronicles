@@ -159,6 +159,9 @@ if (location.hostname === 'pius024.github.io' && navigator.onLine) location.repl
     box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
   }
 
+  // Phone bar: mark the page you are on
+  $$('.thumb-bar a').forEach(function (l) { if (l.pathname === location.pathname) l.setAttribute('aria-current', 'page'); });
+
   // Finder tabs
   var tabs = $$('.finder-tabs [role="tab"]');
   function pick(t) {
