@@ -1,5 +1,5 @@
 // Lets people reopen pages without internet. Always tries the network first, so updates show straight away.
-const CACHE = 'shujaa-3';
+const CACHE = 'shujaa-4';
 const CORE = ["index.html", "About.html", "Program.html", "Impact_Advocacy.html", "Fund.html", "Support.html", "Session.html", "Tools.html", "assets/tools.js", "Brave_step.html", "assets/step.js", "Review_2026.html", "Learn.html", "Stories.html", "Kiswahili.html", "What%27s_haemo.html", "Self_advocacy_skills.html", "Mental_health%26coping.html", "Family_dynamics.html", "Stigma%26misconceptions.html", "assets/site.css", "assets/site.js", "assets/config.js", "assets/session.js", "assets/favicon.svg", "assets/fonts/atkinson-400.woff2", "assets/fonts/atkinson-700.woff2", "assets/fonts/bricolage-grotesque.woff2"];
 // Some hosts send Page.html on to /Page. Browsers refuse to open a saved copy that remembers a redirect, so store a clean one.
 const plain = r => r.redirected ? r.blob().then(b => new Response(b, { status: r.status, headers: { 'Content-Type': r.headers.get('Content-Type') || '' } })) : r;
