@@ -461,3 +461,69 @@ footer .btn-outline { color: #fff; border-color: #fff; }
   .print-card .em-card dd { display: inline; margin-left: 0.15cm; }
   .print-letter #print-letter { display: block; margin: 0; background: none; color: #000; font: 12pt/1.5 var(--body); white-space: pre-wrap; }
 }
+
+/* ---------- Many voices: photos answer each other in speech bubbles ---------- */
+h1 { margin-bottom: 0.35em; }
+.sec-head h2 { margin-bottom: 0.3em; }
+.bubble.green path { fill: var(--green); }
+.bubble.deep path { fill: var(--deep); }
+.bubble.flip svg { transform: scaleX(-1); }
+.voices { position: relative; aspect-ratio: 1 / 1.08; }
+.voices .bubble { position: absolute; right: 0; top: 0; width: 80%; }
+.voices .bubble.green { right: auto; left: 0; top: auto; bottom: 0; width: 45%; }
+.voices .bubble.deep { bottom: 5%; top: auto; width: 34%; }
+.voices .bubble.green path, .voices .bubble.deep path { stroke: var(--paper); stroke-width: 5; paint-order: stroke; }
+.voices .bubble svg { overflow: visible; }
+
+.prog h3 a { color: var(--deep); text-decoration-color: var(--red); text-decoration-thickness: 2px; }
+.prog h3 a:hover { color: var(--red-deep); }
+@media (min-width: 52.01rem) {
+  .prog-lead { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); grid-template-rows: repeat(3, auto); }
+  .prog-lead article:first-child { grid-row: 1 / span 3; display: flex; flex-direction: column; }
+  .prog-lead article:first-child img { flex: 1; min-height: 20rem; height: 0; aspect-ratio: auto; object-position: 62% 40%; }
+  .prog-lead article:first-child h3 { font-size: 2rem; }
+  .prog-lead article:not(:first-child) { display: grid; grid-template-columns: 10rem minmax(0, 1fr); column-gap: 1.5rem; align-content: center; }
+  .prog-lead article:not(:first-child) img { grid-row: 1 / span 2; aspect-ratio: 1; margin: 0; }
+  .prog-lead article:not(:first-child) h3 { font-size: 1.4rem; align-self: end; }
+  .prog-lead article p { margin-bottom: 0; }
+
+  .videos.lead { grid-template-columns: minmax(0, 3.16fr) minmax(0, 1fr) minmax(0, 1fr); }
+  .videos.lead .video:first-child { font-size: 1.4rem; }
+  .videos.shelf { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .videos.shelf .video:not([data-tall]) { grid-column: span 2; }
+
+  .gallery.lead { grid-template-columns: minmax(0, 2.05fr) minmax(0, 1fr); }
+  .gallery.lead figure:first-child { grid-row: 1 / span 2; display: flex; flex-direction: column; }
+  .gallery.lead figure:first-child img { flex: 1; height: 0; aspect-ratio: auto; object-position: 50% 70%; }
+}
+/* Films shot on a phone keep their phone shape */
+.video[data-tall] .thumb img { aspect-ratio: 9 / 16; }
+@media (max-width: 52rem) {
+  .videos.lead, .videos.shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.75rem 1rem; }
+  .videos .video:not([data-tall]) { grid-column: 1 / -1; }
+}
+
+/* A closing panel that speaks */
+.voice-panel { position: relative; padding: clamp(1.75rem, 4vw, 3rem); margin-bottom: 2.5rem; border-radius: 28px; background: var(--red-deep); color: #fff; }
+.voice-panel::after { content: ""; position: absolute; left: 3rem; top: calc(100% - 1px); width: 4rem; height: 2.4rem; background: var(--red-deep); clip-path: polygon(0 0, 100% 0, 12% 100%); }
+.voice-panel h2, .voice-panel .lede { color: #fff; }
+.voice-panel .btn { background: #fff; border-color: #fff; color: var(--red-deep); }
+.voice-panel .btn-outline { background: transparent; color: #fff; }
+.voice-panel .btn:hover { background: var(--deep); border-color: var(--deep); color: #fff; }
+
+/* Inner pages open with a real photo */
+.hero .hero-text > div:has(> .btn) { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+main.hero .hero-split > .hero-text { display: block; }
+.hero-split > .bubble { display: none; }
+@media (min-width: 52.01rem) {
+  main.hero:has(.hero-split) { padding-block: 3rem; }
+  .hero-split { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: 4rem; align-items: center; }
+  .hero-split > .bubble { display: block; }
+}
+@media (max-width: 52rem) {
+  .prog-lead article:not(:first-child) { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); column-gap: 1rem; align-items: start; }
+  .prog-lead article:not(:first-child) img { grid-row: 1 / span 2; aspect-ratio: 1; margin: 0; border-radius: 16px; }
+  .prog-lead article:not(:first-child) h3 { font-size: 1.3rem; }
+  .prog-lead article p { margin-bottom: 0; }
+  .video[data-tall] .thumb::after { left: 0.6rem; bottom: 0.6rem; width: 2.75rem; height: 2.75rem; }
+}
